@@ -6,7 +6,7 @@ Ringkasan teknis cara kerja publikasi, bonus, dan moderasi di **QuarterFull (`qu
 
 - **Bonus Menulis Beruntun (Daily Streak — Rp310.000/bulan):**
   - Terbitkan minimal **1 episode/hari** dimulai dari **tanggal 1** hingga akhir bulan berjalan.
-  - Panjang minimum tiap episode: **3.500+ karakter** (target aman skill ini: **3.800–4.800 karakter** termasuk spasi agar aman dari selisih hitung editor).
+  - Panjang minimum platform: **3.500+ karakter**, namun **standar aman wajib skill ini adalah 5.000–8.000 karakter** (termasuk spasi) agar aman mutlak dari selisih hitung dengan/tanpa spasi maupun pemangkasan baris kosong oleh editor.
   - **Aturan Kritis:** Jangan pernah menghapus episode yang sudah diterbitkan, karena dapat menggugurkan status kelayakan bonus. Jika ada typo, edit di tempat.
   - **Jaring Pengaman:** Siapkan *buffer* 5–7 bab sebelum tanggal 1 dan gunakan **Jadwal Publikasi** di jam konsisten. Jika tersedia event *Kredit Pemulihan* (undang teman yang menerbitkan 5 bab x 3.500+ karakter), manfaatkan sebagai cadangan bila terlewat 1 hari.
 - **Bonus Rasio Tamat Baca (*Read-Through Rate* — Rp550.000 s.d. Rp1.100.000/bulan):**
@@ -33,7 +33,7 @@ Ringkasan teknis cara kerja publikasi, bonus, dan moderasi di **QuarterFull (`qu
 
 ## 3. Pre-Publish QA Checklist
 
-- [ ] Jumlah karakter berada di rentang **3.500–5.000 karakter** (termasuk spasi).
+- [ ] Jumlah karakter berada di rentang **5.000–8.000 karakter** (termasuk spasi; tidak boleh di bawah 5.000).
 - [ ] Paragraf pendek (maksimal 1–3 kalimat per paragraf) agar nyaman dibaca di layar ponsel.
 - [ ] Subjudul bab sudah diisi dan tidak membocorkan *twist* utama.
 - [ ] Akhir bab ditutup dengan *cliffhanger* atau pertanyaan menggantung.
