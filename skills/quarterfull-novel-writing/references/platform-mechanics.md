@@ -4,17 +4,20 @@ Ringkasan teknis cara kerja publikasi, bonus, dan moderasi di **QuarterFull (`qu
 
 ## 1. Struktur Bonus & Kelayakan
 
-- **Bonus Menulis Beruntun (Daily Streak):**
-  - Terbitkan minimal **1 episode/hari** dimulai dari **tanggal 1** bulan berjalan.
-  - Panjang minimum tiap episode: **3.500+ karakter** (target aman skill ini: **3.500–5.000 karakter** termasuk spasi).
-  - **Aturan Kritis:** Jangan pernah menghapus episode yang sudah diterbitkan, karena dapat menggugurkan status kelayakan bonus.
-  - Jika tersedia event *Kredit Pemulihan* (misalnya dari undangan penulis lain), pantau di menu *Benefit* sebagai cadangan jika terlewat 1 hari.
-- **Bonus Rasio Tamat Baca (*Read-Through Rate*):**
-  - Dihitung berdasarkan jumlah total episode (umumnya makin kuat di **30–60+ episode**) dan persentase pembaca yang menamatkan episode hingga akhir.
+- **Bonus Menulis Beruntun (Daily Streak — Rp310.000/bulan):**
+  - Terbitkan minimal **1 episode/hari** dimulai dari **tanggal 1** hingga akhir bulan berjalan.
+  - Panjang minimum tiap episode: **3.500+ karakter** (target aman skill ini: **3.800–4.800 karakter** termasuk spasi agar aman dari selisih hitung editor).
+  - **Aturan Kritis:** Jangan pernah menghapus episode yang sudah diterbitkan, karena dapat menggugurkan status kelayakan bonus. Jika ada typo, edit di tempat.
+  - **Jaring Pengaman:** Siapkan *buffer* 5–7 bab sebelum tanggal 1 dan gunakan **Jadwal Publikasi** di jam konsisten. Jika tersedia event *Kredit Pemulihan* (undang teman yang menerbitkan 5 bab x 3.500+ karakter), manfaatkan sebagai cadangan bila terlewat 1 hari.
+- **Bonus Rasio Tamat Baca (*Read-Through Rate* — Rp550.000 s.d. Rp1.100.000/bulan):**
+  - **Prasyarat:** Berlaku untuk karya yang **sudah lolos Bonus Menulis Beruntun**.
+  - Dihitung berdasarkan jumlah total episode (optimal di **30–60+ episode**) dan persentase pembaca yang menamatkan episode demi episode.
   - Sangat dipengaruhi oleh kekuatan **Episode 1–5** dan konsistensi *cliffhanger* tiap bab.
-- **Peluang Tambahan:**
-  - *Quarterfull Monthly Contest* (kontes cerita yang diselesaikan pembaca).
-  - *GlobalPick* & adaptasi bahasa otomatis ke 40+ negara.
+- **Penghasilan Tambahan & Kontes:**
+  - **Penghasilan per Tayangan (*Pay-per-View*)** + dukungan pembaca (pencairan mendukung **Rekening Bank Indonesia** dan **PayPal**).
+  - **QuarterFull Monthly Contest:** Kontes bulanan berbasis *cerita yang diselesaikan pembaca* (9 penghargaan, hingga **Rp12.000.000 – Rp40.000.000**).
+  - **Event Mingguan/Khusus:** *Streak 14 Hari*, *Tantangan Menara Tujuh Lantai*, dan *Acara Peninjauan* (mis. Rp120.000).
+  - **GlobalPick:** Peluang kurasi & adaptasi bahasa otomatis ke **40+ negara**.
 
 ## 2. Alur Publikasi di Ruang Karya
 
